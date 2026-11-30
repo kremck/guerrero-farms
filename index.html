@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guerrero Farms | Fresh Berries in Amity &amp; McMinnville, Oregon</title>
+<meta name="description" content="Family-owned farm in Yamhill County, Oregon since 2004. Strawberries, raspberries, blueberries and peaches picked daily. Farm stands in Amity and McMinnville, local delivery and wholesale.">
+<link rel="icon" href="https://images.squarespace-cdn.com/content/v1/663256b92dd993491368280d/40bbf2df-cba2-42d5-a730-9308552e9477/Guerrero+farms+logo.jpg?format=100w">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,400;0,500;0,700;1,500;1,700&display=swap">
+<style>
+/* =========================================================
+   Squarespace 7.1-style mockup
+   Site Styles: Work Sans · pill buttons · coral header
+   Colors map to a Squarespace palette:
+   white / light accent / accent / dark accent / black
+   ========================================================= */
+:root{
+  --white:#ffffff;
+  --light-accent:#fbf4ee;   /* cream */
+  --accent:#f4807b;         /* current header coral: hsla(2.44,85%,72%) */
+  --dark-accent:#c8453f;    /* deeper strawberry for buttons */
+  --black:#1d2a1f;          /* deep field green-black */
+  --green:#3d6b45;
+  --text:#2a2f2b;
+  --gutter:4vw;
+  --max:1400px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Work Sans",sans-serif;font-weight:400;font-size:1.05rem;line-height:1.7;color:var(--text);background:var(--white);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4{font-family:"Work Sans",sans-serif;font-weight:700;line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(2.6rem,6vw,4.8rem);font-style:italic}
+h2{font-size:clamp(2rem,4vw,3.2rem);font-style:italic}
+h3{font-size:clamp(1.35rem,2vw,1.7rem)}
+h4{font-size:1.15rem}
+p{margin:0 0 1em}
+.content-wrapper{max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+.center{text-align:center}
+
+/* ---------- Buttons (Squarespace: primary solid pill / secondary outline pill) ---------- */
+.sqs-button{display:inline-block;font-family:"Work Sans",sans-serif;font-weight:500;font-size:1rem;letter-spacing:.02em;padding:1em 2.2em;border-radius:300px;text-decoration:none;border:2px solid transparent;transition:opacity .2s, background .2s, color .2s}
+.sqs-button:hover{opacity:.85}
+.btn-primary{background:var(--dark-accent);color:#fff}
+.btn-secondary{border-color:currentColor;background:transparent}
+.btn-white{background:#fff;color:var(--dark-accent)}
+.btn-small{padding:.7em 1.6em;font-size:.92rem}
+.button-row{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center}
+
+/* ---------- Mockup note (tiny) ---------- */
+.mockup-note{background:#111;color:#bbb;font-size:.72rem;text-align:center;padding:3px 12px;margin:0}
+
+/* ---------- Announcement bar (Squarespace native) ---------- */
+.sqs-announcement-bar{background:var(--black);color:#fff;text-align:center;font-size:.88rem;padding:.55rem 1rem;line-height:1.4}
+.sqs-announcement-bar a{color:#fff;font-weight:500}
+
+/* ---------- Header (Squarespace: logo left, nav right, social, cart) ---------- */
+.header{background:var(--accent);color:var(--black);position:relative;z-index:10}
+.header-inner{max-width:var(--max);margin:0 auto;padding:.6rem var(--gutter);display:flex;align-items:center;gap:2rem}
+.header-title-logo img{height:58px;width:58px;border-radius:50%;object-fit:cover}
+.header-nav{margin-left:auto;display:flex;gap:1.8rem}
+.header-nav a{text-decoration:none;font-size:1rem;font-weight:500;position:relative}
+.header-nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.header-actions{display:flex;align-items:center;gap:1.1rem}
+.header-actions .social{display:flex;align-items:center;gap:.4rem}
+.header-actions .social a{display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%}
+.header-actions .social a:hover{background:rgba(0,0,0,.08)}
+.header-actions svg{width:22px;height:22px;fill:var(--black);display:block}
+.footer-social a{display:flex;align-items:center;gap:.5rem;margin-bottom:.4rem}
+.footer-social svg{width:20px;height:20px;fill:currentColor;flex:0 0 20px}
+.header-cart{text-decoration:none;font-weight:500}
+.header-burger{display:none;margin-left:auto;background:none;border:0;cursor:pointer;padding:8px}
+.header-burger span{display:block;width:26px;height:1.5px;background:var(--black);margin:6px 0}
+.header-menu{display:none;background:var(--accent);padding:1rem var(--gutter) 2rem}
+.header-menu a{display:block;font-size:1.6rem;font-weight:500;text-decoration:none;padding:.4rem 0;color:var(--black)}
+.header-menu.open{display:block}
+@media(max-width:800px){
+  .header-nav,.header-actions .social{display:none}
+  .header-burger{display:block;margin-left:0}
+  .header-actions{margin-left:auto}
+  .header-title-logo img{height:50px;width:50px}
+}
+
+/* ---------- Sections ---------- */
+.page-section{position:relative;padding:clamp(4rem,9vw,7rem) 0}
+.section-background{position:absolute;inset:0;overflow:hidden}
+.section-background img{width:100%;height:100%;object-fit:cover}
+.section-background-overlay{position:absolute;inset:0;background:#000}
+.page-section > .content-wrapper{position:relative}
+.theme-dark{color:#fff}
+.theme-light{background:var(--light-accent)}
+.theme-white{background:var(--white)}
+.theme-black{background:var(--black);color:#fff}
+.lede{font-size:1.15rem;max-width:640px;margin-left:auto;margin-right:auto}
+.kicker{display:block;font-size:.85rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;margin-bottom:1rem}
+
+/* Hero */
+.hero{min-height:82vh;display:flex;align-items:center}
+.hero .section-background img{object-position:50% 65%}
+.hero .section-background-overlay{opacity:.42}
+.hero h1{max-width:900px;margin:0 auto .35em}
+.hero .lede{margin-bottom:2rem}
+.hero .btn-secondary{color:#fff}
+
+/* Highlights strip (4 text blocks) */
+.highlights{padding:2.6rem 0}
+.highlights .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem}
+.highlights h4{font-style:italic;margin-bottom:.25rem}
+.highlights p{margin:0;font-size:.95rem;opacity:.85}
+@media(max-width:900px){.highlights .grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:500px){.highlights .grid{grid-template-columns:1fr;text-align:center}}
+
+/* Produce (blocks on white "card" backgrounds over image) */
+.produce .section-background-overlay{opacity:.55}
+.produce .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2.2vw;margin-top:3rem}
+.produce-card{background:#fff;color:var(--text);border-radius:24px;padding:2.4rem 1.8rem 2.2rem;text-align:center}
+.produce-card .circle{width:min(230px,70%);aspect-ratio:1;margin:0 auto 1.5rem;border-radius:50%;overflow:hidden}
+.produce-card .circle img{width:100%;height:100%;object-fit:cover}
+.produce-card h3{font-style:italic;margin-bottom:.2rem}
+.produce-card .price{font-weight:700;font-size:1.1rem;color:var(--dark-accent);margin-bottom:1.2rem}
+.produce .shop-all{margin-top:3rem}
+@media(max-width:900px){.produce .grid{grid-template-columns:1fr;max-width:460px;margin-left:auto;margin-right:auto}}
+
+/* Services (image + text, alternating — Squarespace "image block, inline" look) */
+.service-row{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center;margin-bottom:6rem}
+.service-row:last-child{margin-bottom:0}
+.service-row.reverse .service-image{order:2}
+.service-image img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:24px}
+.service-text h3{font-size:clamp(1.7rem,3vw,2.4rem);font-style:italic}
+.service-text p{max-width:520px}
+.service-text .sqs-button{margin-top:.6rem}
+@media(max-width:800px){
+  .service-row{grid-template-columns:1fr;gap:1.8rem;margin-bottom:4rem}
+  .service-row.reverse .service-image{order:0}
+}
+
+/* Visit (text + map blocks) */
+.locations{display:grid;grid-template-columns:1fr 1fr;gap:3vw;margin-top:3rem}
+.location h3{font-style:italic}
+.location .map{width:100%;aspect-ratio:16/10;border:0;border-radius:24px;margin-bottom:1.5rem;background:#e9e3da}
+.location p{margin-bottom:1.2rem}
+@media(max-width:800px){.locations{grid-template-columns:1fr;gap:3.5rem}}
+
+/* Accordion block */
+.accordion{max-width:860px;margin:3rem auto 0;border-top:1px solid rgba(0,0,0,.18)}
+.accordion details{border-bottom:1px solid rgba(0,0,0,.18)}
+.accordion summary{list-style:none;cursor:pointer;font-weight:500;font-size:1.2rem;padding:1.4rem 3rem 1.4rem 0;position:relative}
+.accordion summary::-webkit-details-marker{display:none}
+.accordion summary::after{content:"";position:absolute;right:6px;top:50%;width:16px;height:16px;margin-top:-8px;
+  background:linear-gradient(var(--text),var(--text)) center/16px 1.5px no-repeat,linear-gradient(var(--text),var(--text)) center/1.5px 16px no-repeat;transition:transform .25s}
+.accordion details[open] summary::after{transform:rotate(45deg)}
+.accordion details p{padding-bottom:1.4rem;margin:0;max-width:720px}
+
+/* Closing CTA */
+.closing{padding:clamp(5rem,11vw,9rem) 0}
+.closing .section-background-overlay{opacity:.5}
+.closing .btn-secondary{color:#fff}
+
+/* Footer (Squarespace footer section, bright theme) */
+.footer{background:var(--accent);color:var(--black);padding:4.5rem 0 2.5rem}
+.footer .grid{display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:3vw}
+.footer h4{margin-bottom:.8rem}
+.footer p{margin:0 0 .9rem;font-size:.97rem}
+.footer a{text-decoration:none}
+.footer a:hover{text-decoration:underline}
+.footer .logo{width:84px;height:84px;border-radius:50%;margin-bottom:1rem}
+.footer .copyright{text-align:center;font-size:.82rem;margin-top:3.5rem;opacity:.8}
+@media(max-width:900px){.footer .grid{grid-template-columns:1fr 1fr;gap:2.5rem}}
+@media(max-width:500px){.footer .grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<p class="mockup-note">Mockup by Talisman Networks — proposed redesign. All rights of Guerrero Farms belong to their respective owner.</p>
+
+<!-- Squarespace Announcement Bar -->
+<div class="sqs-announcement-bar">
+  Our farm stands reopen April 25. Christmas trees available now — <a href="tel:+19712678806">call (971) 267-8806</a>
+</div>
+
+<!-- Header -->
+<header class="header">
+  <div class="header-inner">
+    <a class="header-title-logo" href="https://www.guerrerofarmsor.com/">
+      <img src="https://images.squarespace-cdn.com/content/v1/663256b92dd993491368280d/40bbf2df-cba2-42d5-a730-9308552e9477/Guerrero+farms+logo.jpg?format=300w" alt="Guerrero Farms">
+    </a>
+    <nav class="header-nav">
+      <a href="https://www.guerrerofarmsor.com/shop">Shop</a>
+      <a href="https://www.guerrerofarmsor.com/services">Services</a>
+      <a href="#visit">Farm Stands</a>
+      <a href="https://www.guerrerofarmsor.com/about">About</a>
+      <a href="https://www.guerrerofarmsor.com/contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <span class="social">
+        <a href="https://www.instagram.com/guerrero_produce/" target="_blank" rel="noopener" aria-label="Guerrero Farms on Instagram"><svg viewBox="15 15 34 34" aria-hidden="true"><path d="M46.91,25.816c-0.073-1.597-0.326-2.687-0.697-3.641c-0.383-0.986-0.896-1.823-1.73-2.657c-0.834-0.834-1.67-1.347-2.657-1.73c-0.954-0.371-2.045-0.624-3.641-0.697C36.585,17.017,36.074,17,32,17s-4.585,0.017-6.184,0.09c-1.597,0.073-2.687,0.326-3.641,0.697c-0.986,0.383-1.823,0.896-2.657,1.73c-0.834,0.834-1.347,1.67-1.73,2.657c-0.371,0.954-0.624,2.045-0.697,3.641C17.017,27.415,17,27.926,17,32c0,4.074,0.017,4.585,0.09,6.184c0.073,1.597,0.326,2.687,0.697,3.641c0.383,0.986,0.896,1.823,1.73,2.657c0.834,0.834,1.67,1.347,2.657,1.73c0.954,0.371,2.045,0.624,3.641,0.697C27.415,46.983,27.926,47,32,47s4.585-0.017,6.184-0.09c1.597-0.073,2.687-0.326,3.641-0.697c0.986-0.383,1.823-0.896,2.657-1.73c0.834-0.834,1.347-1.67,1.73-2.657c0.371-0.954,0.624-2.045,0.697-3.641C46.983,36.585,47,36.074,47,32S46.983,27.415,46.91,25.816z M44.21,38.061c-0.067,1.462-0.311,2.257-0.516,2.785c-0.272,0.7-0.597,1.2-1.122,1.725c-0.525,0.525-1.025,0.85-1.725,1.122c-0.529,0.205-1.323,0.45-2.785,0.516c-1.581,0.072-2.056,0.087-6.061,0.087s-4.48-0.015-6.061-0.087c-1.462-0.067-2.257-0.311-2.785-0.516c-0.7-0.272-1.2-0.597-1.725-1.122c-0.525-0.525-0.85-1.025-1.122-1.725c-0.205-0.529-0.45-1.323-0.516-2.785c-0.072-1.582-0.087-2.056-0.087-6.061s0.015-4.48,0.087-6.061c0.067-1.462,0.311-2.257,0.516-2.785c0.272-0.7,0.597-1.2,1.122-1.725c0.525-0.525,1.025-0.85,1.725-1.122c0.529-0.205,1.323-0.45,2.785-0.516c1.582-0.072,2.056-0.087,6.061-0.087s4.48,0.015,6.061,0.087c1.462,0.067,2.257,0.311,2.785,0.516c0.7,0.272,1.2,0.597,1.725,1.122c0.525,0.525,0.85,1.025,1.122,1.725c0.205,0.529,0.45,1.323,0.516,2.785c0.072,1.582,0.087,2.056,0.087,6.061S44.282,36.48,44.21,38.061z M32,24.297c-4.254,0-7.703,3.449-7.703,7.703c0,4.254,3.449,7.703,7.703,7.703c4.254,0,7.703-3.449,7.703-7.703C39.703,27.746,36.254,24.297,32,24.297z M32,37c-2.761,0-5-2.239-5-5c0-2.761,2.239-5,5-5s5,2.239,5,5C37,34.761,34.761,37,32,37z M40.007,22.193c-0.994,0-1.8,0.806-1.8,1.8c0,0.994,0.806,1.8,1.8,1.8c0.994,0,1.8-0.806,1.8-1.8C41.807,22.999,41.001,22.193,40.007,22.193z"/></svg></a>
+        <a href="https://www.facebook.com/GuerreroFarms503/" target="_blank" rel="noopener" aria-label="Guerrero Farms on Facebook"><svg viewBox="15 15 34 34" aria-hidden="true"><path d="M34.1,47V33.3h4.6l0.7-5.3h-5.3v-3.4c0-1.5,0.4-2.6,2.6-2.6l2.8,0v-4.8c-0.5-0.1-2.2-0.2-4.1-0.2c-4.1,0-6.9,2.5-6.9,7V28H24v5.3h4.6V47H34.1z"/></svg></a>
+      </span>
+      <a class="header-cart" href="https://www.guerrerofarmsor.com/cart">Cart (0)</a>
+    </div>
+    <button class="header-burger" aria-label="Open menu" aria-expanded="false" onclick="var m=document.getElementById('menu');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))"><span></span><span></span></button>
+  </div>
+  <div class="header-menu" id="menu">
+    <a href="https://www.guerrerofarmsor.com/shop">Shop</a>
+    <a href="https://www.guerrerofarmsor.com/services">Services</a>
+    <a href="#visit">Farm Stands</a>
+    <a href="https://www.guerrerofarmsor.com/about">About</a>
+    <a href="https://www.guerrerofarmsor.com/contact">Contact</a>
+    <a href="https://www.instagram.com/guerrero_produce/" target="_blank" rel="noopener" style="font-size:1.1rem">Instagram</a>
+    <a href="https://www.facebook.com/GuerreroFarms503/" target="_blank" rel="noopener" style="font-size:1.1rem">Facebook</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- Section 1: Hero (full-bleed image, dark theme) -->
+  <section class="page-section hero theme-dark">
+    <div class="section-background">
+      <img src="https://images.squarespace-cdn.com/content/v1/663256b92dd993491368280d/6b4cd641-cb52-458f-ae57-59eb07d1324d/Guerrero+Farms+pic+2.jpg?format=2500w" alt="">
+      <div class="section-background-overlay"></div>
+    </div>
+    <div class="content-wrapper center">
+      <span class="kicker">Family owned in Yamhill County since 2004</span>
+      <h1>Berries picked fresh every day</h1>
+      <p class="lede">Strawberries, raspberries and blueberries from our fields to our farm stands in Amity and McMinnville.</p>
+      <div class="button-row">
+        <a class="sqs-button btn-primary" href="https://www.guerrerofarmsor.com/shop">Shop Produce</a>
+        <a class="sqs-button btn-secondary" href="#visit">Visit a Farm Stand</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Highlights (light theme, 4 text blocks) -->
+  <section class="page-section highlights theme-light">
+    <div class="content-wrapper grid">
+      <div><h4>Picked Daily</h4><p>Harvested fresh every morning in season.</p></div>
+      <div><h4>Two Farm Stands</h4><p>Amity and McMinnville, open 7 days a week.</p></div>
+      <div><h4>Local Delivery</h4><p>Fresh produce brought to your door.</p></div>
+      <div><h4>Wholesale</h4><p>Supplying restaurants and grocers across Oregon.</p></div>
+    </div>
+  </section>
+
+  <!-- Section 3: Produce Picked Daily (image background, items on white cards for readability) -->
+  <section class="page-section produce theme-dark" id="produce">
+    <div class="section-background">
+      <img src="https://images.squarespace-cdn.com/content/v1/663256b92dd993491368280d/1714576996388-I9NLYGDCO4EPPCFUFRWQ/image-asset.jpeg?format=2500w" alt="" loading="lazy">
+      <div class="section-background-overlay"></div>
+    </div>
+    <div class="content-wrapper center">
+      <h2>Produce Picked Daily</h2>
+      <p class="lede">Grown on our family farm and picked at peak ripeness.</p>
+      <div class="grid">
+        <div class="produce-card">
+          <div class="circle"><img src="https://images.squarespace-cdn.com/content/v1/663256b92dd993491368280d/b5bc00e0-0cfc-4a04-a1a1-d16f26ef5139/Guerrero+Farms+Raspberry+1.jpg?format=750w" alt="Ripe red raspberries on the bush" loading="lazy"></div>
+          <h3>Farm Fresh Raspberries</h3>
+          <p class="price">Starting at $4</p>
+          <a class="sqs-button btn-primary btn-small" href="https://www.guerrerofarmsor.com/shop">Shop Raspberries</a>
+        </div>
+        <div class="produce-card">
+          <div class="circle"><img src="https://images.squarespace-cdn.com/content/v1/663256b92dd993491368280d/7485887b-f1ca-4e61-88a0-249cc601a928/FPJ+Strawberries.jpg?format=750w" alt="Fresh strawberries in a flat" loading="lazy"></div>
+          <h3>Everbearing Strawberries</h3>
+          <p class="price">Starting at $5</p>
+          <a class="sqs-button btn-primary btn-small" href="https://www.guerrerofarmsor.com/shop">Shop Strawberries</a>
+        </div>
+        <div class="produce-card">
+          <div class="circle"><img src="https://images.squarespace-cdn.com/content/v1/663256b92dd993491368280d/cf22eeea-6f19-4f84-a95e-0a5b1c86c020/Guerrero+Farms+Blueberries.jpg?format=750w" alt="A box of fresh blueberries" loading="lazy"></div>
+          <h3>Duke Blueberries</h3>
+          <p class="price">Starting at $5</p>
+          <a class="sqs-button btn-primary btn-small" href="https://www.guerrerofarmsor.com/shop">Shop Blueberries</a>
+        </div>
+      </div>
+      <div class="shop-all">
+        <a class="sqs-button btn-white" href="https://www.guerrerofarmsor.com/shop">Shop All Produce</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Services (white theme, image + text rows) -->
+  <section class="page-section theme-white" id="services">
+    <div class="content-wrapper">
+      <div class="center" style="margin-bottom:4.5rem">
+        <h2>We accommodate all your needs</h2>
+        <p class="lede">Visit us, have it delivered, or stock your business with fresh Yamhill County berries.</p>
+      </div>
+
+      <div class="service-row">
+        <div class="service-image"><img src="https://images.squarespace-cdn.com/content/v1/663256b92dd993491368280d/dde7e37e-71d8-4a4c-89cf-cf64dcbfbf38/Farmers+Market+1.jpeg?format=1000w" alt="Guerrero Farms market stall with strawberries and blackberries" loading="lazy"></div>
+        <div class="service-text">
+          <h3>Farmers Markets &amp; Farm Stands</h3>
+          <p>We bring the freshest produce at the best prices to all our local markets and farm stands, straight from our fields.</p>
+          <a class="sqs-button btn-primary" href="#visit">Find a Farm Stand</a>
+        </div>
+      </div>
+
+      <div class="service-row reverse">
+        <div class="service-image"><img src="https://images.squarespace-cdn.com/content/v1/663256b92dd993491368280d/aa75ea4f-20cf-4c5e-bc2b-28c8367ee21b/Farm+worker+pic+1.jpeg?format=1000w" alt="Farmer kneeling in a strawberry field holding a tray of strawberries" loading="lazy" style="object-position:50% 35%"></div>
+        <div class="service-text">
+          <h3>From Our Farm to Your Home</h3>
+          <p>Getting out of the house isn't always possible, so we deliver to our local cities. Whether you're craving strawberries or raspberries, we'll bring our best produce to your doorstep.</p>
+          <a class="sqs-button btn-primary" href="tel:+19712678806">Call to Order Delivery</a>
+        </div>
+      </div>
+
+      <div class="service-row">
+        <div class="service-image"><img src="https://images.squarespace-cdn.com/content/v1/663256b92dd993491368280d/04411353-ff52-4cc2-a7ee-81bf99e2c094/Guerrero+Farms+main+pic+1.jpeg?format=1000w" alt="Box of strawberries in the field at sunset" loading="lazy"></div>
+        <div class="service-text">
+          <h3>Wholesale</h3>
+          <p>We supply restaurants and grocery stores all around Oregon with farm-fresh produce, plus Christmas trees wholesale and retail. Bring the best berries in Yamhill County to your customers.</p>
+          <a class="sqs-button btn-primary" href="https://www.guerrerofarmsor.com/contact">Request Wholesale Info</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Visit (light theme, text + map blocks) -->
+  <section class="page-section theme-light" id="visit">
+    <div class="content-wrapper">
+      <div class="center">
+        <h2>Visit Our Farm Stands</h2>
+        <p class="lede">Open Monday – Sunday, 9am – 6pm<br>April 25th – October 31st</p>
+      </div>
+      <div class="locations">
+        <div class="location">
+          <iframe class="map" loading="lazy" title="Map to Amity Farm Stand" src="https://maps.google.com/maps?q=16001%20S%20Highway%2099W%2C%20Amity%2C%20OR%2097101&z=14&output=embed"></iframe>
+          <h3>Amity Farm Stand</h3>
+          <p>16001 S Highway 99W<br>Amity, OR 97101</p>
+          <a class="sqs-button btn-primary btn-small" href="https://www.google.com/maps/dir/?api=1&amp;destination=16001%20S%20Highway%2099W%2C%20Amity%2C%20OR%2097101" target="_blank" rel="noopener">Get Directions</a>
+        </div>
+        <div class="location">
+          <iframe class="map" loading="lazy" title="Map to McMinnville Stand" src="https://maps.google.com/maps?q=500%20SW%20Adams%20St%2C%20McMinnville%2C%20OR%2097128&z=14&output=embed"></iframe>
+          <h3>McMinnville Stand</h3>
+          <p>500 SW Adams St<br>McMinnville, OR 97128</p>
+          <a class="sqs-button btn-primary btn-small" href="https://www.google.com/maps/dir/?api=1&amp;destination=500%20SW%20Adams%20St%2C%20McMinnville%2C%20OR%2097128" target="_blank" rel="noopener">Get Directions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 6: FAQ (Accordion block) -->
+  <section class="page-section theme-white">
+    <div class="content-wrapper">
+      <h2 class="center">Frequently Asked Questions</h2>
+      <div class="accordion">
+        <details><summary>When are the farm stands open?</summary><p>Both stands are open 7 days a week, 9am – 6pm, from April 25th through October 31st.</p></details>
+        <details><summary>What's in season?</summary><p>We're known for strawberries, raspberries, blueberries and peaches. Selection changes through the season, so check our <a href="https://www.guerrerofarmsor.com/shop">shop</a> or give us a call.</p></details>
+        <details><summary>Do you deliver?</summary><p>Yes, we deliver to our local cities. Call <a href="tel:+19712678806">(971) 267-8806</a> to place your order.</p></details>
+        <details><summary>Can my restaurant or store buy wholesale?</summary><p>Yes. We supply restaurants and grocery stores around Oregon. <a href="https://www.guerrerofarmsor.com/contact">Contact us</a> for pricing and availability.</p></details>
+        <details><summary>Do you sell Christmas trees?</summary><p>Yes, both wholesale and retail. Call us for this year's availability.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 7: Closing CTA (full-bleed image) -->
+  <section class="page-section closing theme-dark">
+    <div class="section-background">
+      <img src="https://images.squarespace-cdn.com/content/v1/663256b92dd993491368280d/04411353-ff52-4cc2-a7ee-81bf99e2c094/Guerrero+Farms+main+pic+1.jpeg?format=2500w" alt="" loading="lazy">
+      <div class="section-background-overlay"></div>
+    </div>
+    <div class="content-wrapper center">
+      <h2>Craving fresh berries?</h2>
+      <p class="lede" style="margin-bottom:2rem">Shop online, stop by a farm stand, or call us for delivery.</p>
+      <div class="button-row">
+        <a class="sqs-button btn-primary" href="https://www.guerrerofarmsor.com/shop">Shop Produce</a>
+        <a class="sqs-button btn-secondary" href="tel:+19712678806">Call (971) 267-8806</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="content-wrapper">
+    <div class="grid">
+      <div>
+        <img class="logo" src="https://images.squarespace-cdn.com/content/v1/663256b92dd993491368280d/40bbf2df-cba2-42d5-a730-9308552e9477/Guerrero+farms+logo.jpg?format=300w" alt="Guerrero Farms" loading="lazy">
+        <p>Family owned and operated in Yamhill County, Oregon since 2004.</p>
+      </div>
+      <div>
+        <h4>Farm Stand Hours</h4>
+        <p>Monday – Sunday<br>9am – 6pm</p>
+        <p>April 25th – October 31st</p>
+      </div>
+      <div>
+        <h4>Locations</h4>
+        <p><strong>Amity Farm Stand</strong><br>16001 S Highway 99W<br>Amity, OR 97101</p>
+        <p><strong>McMinnville Stand</strong><br>500 SW Adams St<br>McMinnville, OR 97128</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><a href="tel:+19712678806">971-267-8806</a><br><a href="mailto:Guerrerofamilyfarms@gmail.com">Guerrerofamilyfarms@gmail.com</a></p>
+        <p class="footer-social">
+          <a href="https://www.instagram.com/guerrero_produce/" target="_blank" rel="noopener"><svg viewBox="15 15 34 34" aria-hidden="true"><path d="M46.91,25.816c-0.073-1.597-0.326-2.687-0.697-3.641c-0.383-0.986-0.896-1.823-1.73-2.657c-0.834-0.834-1.67-1.347-2.657-1.73c-0.954-0.371-2.045-0.624-3.641-0.697C36.585,17.017,36.074,17,32,17s-4.585,0.017-6.184,0.09c-1.597,0.073-2.687,0.326-3.641,0.697c-0.986,0.383-1.823,0.896-2.657,1.73c-0.834,0.834-1.347,1.67-1.73,2.657c-0.371,0.954-0.624,2.045-0.697,3.641C17.017,27.415,17,27.926,17,32c0,4.074,0.017,4.585,0.09,6.184c0.073,1.597,0.326,2.687,0.697,3.641c0.383,0.986,0.896,1.823,1.73,2.657c0.834,0.834,1.67,1.347,2.657,1.73c0.954,0.371,2.045,0.624,3.641,0.697C27.415,46.983,27.926,47,32,47s4.585-0.017,6.184-0.09c1.597-0.073,2.687-0.326,3.641-0.697c0.986-0.383,1.823-0.896,2.657-1.73c0.834-0.834,1.347-1.67,1.73-2.657c0.371-0.954,0.624-2.045,0.697-3.641C46.983,36.585,47,36.074,47,32S46.983,27.415,46.91,25.816z M44.21,38.061c-0.067,1.462-0.311,2.257-0.516,2.785c-0.272,0.7-0.597,1.2-1.122,1.725c-0.525,0.525-1.025,0.85-1.725,1.122c-0.529,0.205-1.323,0.45-2.785,0.516c-1.581,0.072-2.056,0.087-6.061,0.087s-4.48-0.015-6.061-0.087c-1.462-0.067-2.257-0.311-2.785-0.516c-0.7-0.272-1.2-0.597-1.725-1.122c-0.525-0.525-0.85-1.025-1.122-1.725c-0.205-0.529-0.45-1.323-0.516-2.785c-0.072-1.582-0.087-2.056-0.087-6.061s0.015-4.48,0.087-6.061c0.067-1.462,0.311-2.257,0.516-2.785c0.272-0.7,0.597-1.2,1.122-1.725c0.525-0.525,1.025-0.85,1.725-1.122c0.529-0.205,1.323-0.45,2.785-0.516c1.582-0.072,2.056-0.087,6.061-0.087s4.48,0.015,6.061,0.087c1.462,0.067,2.257,0.311,2.785,0.516c0.7,0.272,1.2,0.597,1.725,1.122c0.525,0.525,0.85,1.025,1.122,1.725c0.205,0.529,0.45,1.323,0.516,2.785c0.072,1.582,0.087,2.056,0.087,6.061S44.282,36.48,44.21,38.061z M32,24.297c-4.254,0-7.703,3.449-7.703,7.703c0,4.254,3.449,7.703,7.703,7.703c4.254,0,7.703-3.449,7.703-7.703C39.703,27.746,36.254,24.297,32,24.297z M32,37c-2.761,0-5-2.239-5-5c0-2.761,2.239-5,5-5s5,2.239,5,5C37,34.761,34.761,37,32,37z M40.007,22.193c-0.994,0-1.8,0.806-1.8,1.8c0,0.994,0.806,1.8,1.8,1.8c0.994,0,1.8-0.806,1.8-1.8C41.807,22.999,41.001,22.193,40.007,22.193z"/></svg>Instagram</a>
+          <a href="https://www.facebook.com/GuerreroFarms503/" target="_blank" rel="noopener"><svg viewBox="15 15 34 34" aria-hidden="true"><path d="M34.1,47V33.3h4.6l0.7-5.3h-5.3v-3.4c0-1.5,0.4-2.6,2.6-2.6l2.8,0v-4.8c-0.5-0.1-2.2-0.2-4.1-0.2c-4.1,0-6.9,2.5-6.9,7V28H24v5.3h4.6V47H34.1z"/></svg>Facebook</a>
+        </p>
+      </div>
+    </div>
+    <p class="copyright">© 2026 Guerrero Farms</p>
+  </div>
+</footer>
+
+</body>
+</html>
